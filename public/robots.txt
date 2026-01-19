@@ -1,0 +1,10 @@
+# robots.txt pour zenigamespot.com
+
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://zenigamespot.com/sitemap.xml
+
+# Crawl-delay (optionnel)
+Crawl-delay: 1
